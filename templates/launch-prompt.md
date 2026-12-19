@@ -1,10 +1,10 @@
-# Northkind repository launch prompt
+# northcoded repository launch prompt
 
 Apply these instructions to the connected product repository. Implement the improvements and verify them. Keep existing user changes, architecture and working deployments intact.
 
 1. Inspect the code, docs, history and deployment paths. Run the app with fictional data. Identify the audience, everyday problem, strongest workflow and real launch blockers.
-2. Read BRAND.md and USAGE.md at https://github.com/Northkind/brand. Use the shared assets and copy templates/footer.md from that repository. Verify the raw URLs. Keep application artwork in the product repository and let the product have its own visual style.
-3. Build a concise landing page using templates/README.md as a starting point. Replace every placeholder. Add an original 1600 × 500 banner, a clear hook, verified badges, benefit-led features, quick start, support and the Northkind footer. Link only to real public projects.
+2. Read BRAND.md and USAGE.md at https://github.com/northcoded/brand. Use the shared assets and copy templates/footer.md from that repository. Verify the raw URLs. Keep application artwork in the product repository and let the product have its own visual style.
+3. Build a concise landing page using templates/README.md as a starting point. Replace every placeholder. Add an original 1600 × 500 banner, a clear hook, verified badges, benefit-led features, quick start, support and the northcoded footer. Link only to real public projects.
 4. Capture actual screens with fictional data at consistent sizes. Record a 15–30 second working flow. Export an optimized README GIF and a social MP4. Keep editable sources and capture scripts under docs/assets where practical. Keep secrets and household details out of captures. Never simulate unsupported features.
 5. Test a clean installation. For server apps provide Compose, an example environment, persistent storage, ports and secure defaults where appropriate. Cover Synology if supported. For desktop apps document native installation. Explain first run, updates, backup, recovery and troubleshooting.
 6. Where practical prepare an isolated, resettable demo with sample data and no external side effects. Do not publish it or advertise an unverified URL.
